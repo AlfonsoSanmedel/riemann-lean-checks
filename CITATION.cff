@@ -9,6 +9,7 @@ authors:
   - given-names: "Alfonso"
     family-names: "L.P."
     affiliation: "Spain"
+    orcid: "https://orcid.org/0009-0005-6095-7511"
 abstract: >-
   Kernel-checked Lean 4 + Mathlib verifications for the series "41 steps towards
   the Riemann Hypothesis": the Mathlib statement of RH, two real inequalities
