@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Si usas este software, cítalo así / If you use this software, please cite it as below."
+title: "riemann-lean-checks: the Riemann Hypothesis statement and 45 formal checks in Lean 4 + Mathlib"
+version: "1.0"
+date-released: "2026-12-18"
+license: Apache-2.0
+repository-code: "https://github.com/AlfonsoSanmedel/riemann-lean-checks"
+authors:
+  - given-names: "Alfonso"
+    family-names: "L.P."
+    affiliation: "Spain"
+abstract: >-
+  Kernel-checked Lean 4 + Mathlib verifications for the series "41 steps towards
+  the Riemann Hypothesis": the Mathlib statement of RH, two real inequalities
+  (Fejér 3-4-1 and the Stepanov excess law), and finite checks of Robin, Lagarias,
+  Nicolas, Hasse-Weil, modularity, Ramanujan tau, Leech, Kummer and more.
+  It does not prove the Riemann Hypothesis. Prepared with assistance from
+  Claude (Anthropic); an AI is not an author.
+keywords:
+  - Riemann Hypothesis
+  - Lean 4
+  - Mathlib
+  - formal verification
