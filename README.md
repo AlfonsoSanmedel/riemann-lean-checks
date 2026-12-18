@@ -56,10 +56,6 @@ Kernel-checked **Lean 4 + Mathlib** verifications for the series "41 steps towar
 - Kummer and von Staudt–Clausen.
 - Mertens, the Chebyshev race, emirps, Jacobi, Miller–Rabin and an Iwasawa-type tower.
 
-**Not claimed**
-
-- This repository does **not** prove the Riemann Hypothesis. The formal proof is L. Alpöge's (with Claude, 20 Nov 2026), cited here only.
-- All numerical checks are finite.
 
 ## Uso de IA / AI use
 
