@@ -1,0 +1,19 @@
+name: Verificar Lean
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+      - name: Descargar Mathlib
+        run: lake exe cache get
+      - name: Compilar enunciado RH
+        run: lake env lean EnunciadoRH.lean
+      - name: Compilar Riemann (45 checks)
+        run: lake env lean RiemannCompleto.lean
