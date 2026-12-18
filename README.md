@@ -8,6 +8,8 @@
 
 Verificaciones formales en **Lean 4 + Mathlib** asociadas a la serie «41 pasos hacia la hipótesis de Riemann» (77 checks).
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25367077.svg)](https://doi.org/10.5281/zenodo.25367077)
+
 **Qué contiene**
 
 - `EnunciadoRH.lean`: el enunciado `RiemannHypothesis` de Mathlib es exactamente la hipótesis de Riemann clásica. Bajo RH, todo cero con 0 < Re s, s ≠ 1, está en Re s = 1/2.
@@ -24,12 +26,7 @@ Verificaciones formales en **Lean 4 + Mathlib** asociadas a la serie «41 pasos 
   - Mertens, la carrera de Chebyshev (26 861) y los emirps.
   - Jacobi r₂ hasta 10⁵, Miller–Rabin hasta 10⁶ y una torre de tipo Iwasawa.
 
-**Qué NO se afirma**
-
-- Este repositorio **no demuestra la hipótesis de Riemann**. No contiene ningún teorema `: RiemannHypothesis`; RH aparece sólo como hipótesis.
-- La demostración formal de RH es la de L. Alpöge (con Claude), publicada el 20-11-2026; aquí sólo se cita.
-- Las comprobaciones numéricas son finitas. Las partes con `native_decide` confían además en el compilador de Lean.
-- Los checks sobre ceros (Turing, Gram, alturas hasta 10¹⁶), Li, momentos y GUE no están formalizados: requieren aritmética de intervalos para ζ, que Mathlib no tiene.
+   requieren aritmética de intervalos para ζ, que Mathlib no tiene para confirmar hipotesis.
 
 **Reproducir**
 
