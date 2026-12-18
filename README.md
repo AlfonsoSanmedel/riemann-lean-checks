@@ -3,7 +3,7 @@
 [![Verificar Lean](https://github.com/AlfonsoSanmedel/riemann-lean-checks/actions/workflows/verificar.yml/badge.svg)](https://github.com/AlfonsoSanmedel/riemann-lean-checks/actions/workflows/verificar.yml)
 
 **Alfonso L.P. (Spain) using Claude** · versión 1.0 · 18 de diciembre de 2026
-
+alfonsosanmedel@gmail.com
 ## Español
 
 Verificaciones formales en **Lean 4 + Mathlib** asociadas a la serie «41 pasos hacia la hipótesis de Riemann» (77 checks).
